@@ -1,0 +1,794 @@
+
+{
+  "app": {
+    "title": "Mon Bullet Journal"
+  },
+  "common": {
+    "save": "Sauvegarder",
+    "cancel": "Annuler",
+    "loading": "Chargement...",
+    "add": "Ajouter",
+    "edit": "Modifier",
+    "delete": "Supprimer",
+    "who": "Qui ?",
+    "positive": "Positif",
+    "negative": "Négatif",
+    "newIdea": "Nouvelle idée...",
+    "forWhom": "Pour qui ?"
+  },
+  "settings": {
+    "title": "Paramètres",
+    "tabs": {
+      "pageManagement": {
+        "title": "Gestion des pages"
+      },
+      "theme": {
+        "title": "Thème",
+        "description": "Choisissez votre palette de couleurs préférée.",
+        "themes": {
+          "rose": "Rose",
+          "green": "Vert",
+          "blue": "Bleu",
+          "purple": "Violet"
+        }
+      },
+      "explanations": {
+        "title": "Explication des onglets"
+      }
+    },
+    "renameDialog": {
+      "title": "Renommer l'élément",
+      "description": "Entrez un nouveau nom pour \"{{name}}\".",
+      "placeholder": "Nouveau nom"
+    }
+  },
+  "pages": {
+    "admin": {
+      "title": "Gestion de l'administratif",
+      "description": "Suivez vos documents importants et vos démarches.",
+      "selectCategory": "Sélectionnez une catégorie dans le menu latéral pour commencer.",
+      "intro": {
+        "p1": "Prendre soin de son administratif, c’est prendre soin de sa tranquillité d’esprit.",
+        "p2": "Cette section te permet de centraliser, suivre et planifier toutes les démarches importantes : papiers d’identité, impôts, CAF, assurances, contrats du quotidien, voiture, logement, etc.",
+        "p3": "En notant ici les dates de validité, les échéances, les documents à mettre à jour ou les contacts utiles, tu évites le stress des oublis. Tu peux aussi y inscrire des checklists, les étapes clés pour chaque démarche (déménagement, sinistre, déclaration d’impôts, renouvellement de carte vitale…) et les liens pratiques à conserver.",
+        "p4": "L’objectif : transformer la paperasse en un système clair, organisé et facile à gérer — pour avoir l’esprit libre au quotidien."
+      }
+    },
+    "caf": {
+      "title": "Caf",
+      "description": "Gérez vos informations et démarches auprès de la CAF.",
+      "possibleBenefits": "Prestations possibles",
+      "conditions": "Conditions",
+      "benefits": {
+        "housing": {
+          "title": "APL / AL (aide au logement)",
+          "description": "Aide pour réduire le loyer",
+          "conditions": "Selon revenus, type de logement, composition du foyer"
+        },
+        "rsa": {
+          "title": "RSA (Revenu de solidarité active)",
+          "description": "Soutien pour les personnes sans ou faibles revenus",
+          "conditions": "Condition : résidence en France, âge ≥ 25 ans (ou jeunes avec conditions)"
+        },
+        "paje": {
+          "title": "PAJE (Prestation d’accueil du jeune enfant)",
+          "description": "Allocations naissance / adoption, complément de libre choix du mode de garde",
+          "conditions": "Selon revenus, enfant < 3 ans"
+        },
+        "family": {
+          "title": "Allocations familiales",
+          "description": "Versement mensuel selon nombre d’enfants à charge",
+          "conditions": "À partir de 2 enfants"
+        },
+        "activityBonus": {
+          "title": "Prime d’activité",
+          "description": "Complément de revenu pour travailleurs modestes",
+          "conditions": "Déclarée mensuellement ou trimestriellement selon situation"
+        },
+        "other": {
+          "title": "Autres aides",
+          "description": "Aide au logement étudiant, allocation handicap, aide exceptionnelle COVID…",
+          "conditions": "Vérifier éligibilité sur site CAF"
+        }
+      },
+      "quarterlyDeclaration": {
+        "title": "Déclaration trimestrielle",
+        "description": "Certaines prestations comme APL ou RSA nécessitent une actualisation trimestrielle des revenus.",
+        "steps": {
+          "title": "Étapes pratiques",
+          "notification": {
+            "title": "Notification",
+            "description": "Recevoir le rappel de la CAF par courrier ou mail."
+          },
+          "login": {
+            "title": "Connexion",
+            "description": "Se connecter sur caf.fr ou via l’application mobile."
+          },
+          "declaration": {
+            "title": "Déclaration",
+            "description": "Vérifier ou déclarer",
+            "item1": "Revenus du trimestre précédent (salaires, chômage...).",
+            "item2": "Situation familiale (mariage, naissance...).",
+            "item3": "Adresse, type de logement, montant du loyer."
+          },
+          "validation": {
+            "title": "Validation",
+            "description": "Valider la déclaration."
+          },
+          "confirmation": {
+            "title": "Confirmation",
+            "description": "Conserver le reçu (PDF ou capture écran)."
+          }
+        },
+        "reminder": {
+          "title": "Rappel",
+          "item1": "L’actualisation se fait tous les 3 mois → prévoir une alarme ou un rappel.",
+          "item2": "Un retard peut entraîner une suspension temporaire des aides."
+        }
+      }
+    },
+    "moving": {
+      "title": "Déménagement",
+      "description": "Checklist et informations utiles pour votre déménagement.",
+      "loading": "Chargement...",
+      "beforeTitle": "1. Avant le déménagement",
+      "contractsTitle": "Contrats à résilier ou transférer",
+      "otherAdminTitle": "Autres démarches administratives",
+      "duringTitle": "2. Pendant le déménagement",
+      "contracts": {
+        "electricity": {
+          "service": "Électricité / Gaz",
+          "action": "Résilier ou transférer",
+          "delay": "2–3 semaines avant",
+          "notes": "Relevé compteur avant départ"
+        },
+        "water": {
+          "service": "Eau",
+          "action": "Résilier / transférer",
+          "delay": "2–3 semaines avant",
+          "notes": "Contacter mairie ou service des eaux local"
+        },
+        "internet": {
+          "service": "Internet / Téléphone fixe / TV",
+          "action": "Résilier ou transfert ligne",
+          "delay": "3–4 semaines avant",
+          "notes": "Vérifier conditions de résiliation / box à restituer"
+        },
+        "insurance": {
+          "service": "Assurance habitation",
+          "action": "Résilier ou adapter contrat",
+          "delay": "1 mois avant",
+          "notes": "Nouveau bail / nouvelle adresse nécessaire"
+        },
+        "healthInsurance": {
+          "service": "Mutuelle santé",
+          "action": "Adapter contrat si changement d’adresse",
+          "delay": "Dès déménagement",
+          "notes": "Certaines mutuelles proposent mise à jour en ligne"
+        },
+        "bank": {
+          "service": "Banque / prélèvements automatiques",
+          "action": "Notifier changement d’adresse",
+          "delay": "2–3 semaines avant",
+          "notes": "Mettre à jour RIB si nécessaire"
+        }
+      },
+      "procedures": {
+        "caf": "CAF / Aides sociales : déclarer changement d’adresse → mise à jour droits.",
+        "taxes": "Impôts : déclarer nouvelle adresse pour courrier fiscal.",
+        "socialSecurity": "Sécurité sociale / mutuelle : vérifier que les courriers arrivent à la nouvelle adresse.",
+        "school": "École / crèche / activités enfants : informer de la nouvelle adresse et inscrire à nouveau si nécessaire.",
+        "post": "Poste / courrier : faire réexpédition du courrier (La Poste)."
+      },
+      "duringProcedures": {
+        "meterReading": "Faire relevé des compteurs (électricité, gaz, eau) → noter chiffres exacts et faire photo.",
+        "inventory": "Vérifier état des lieux pour l’ancien logement → obligatoire pour récupérer caution.",
+        "file": "Préparer dossier administratif complet pour le nouvel appartement : contrat de bail, attestation assurance, relevés compteurs."
+      }
+    },
+    "taxes": {
+      "title": "Impôts",
+      "description": "Suivez vos déclarations et paiements d'impôts.",
+      "annualReturn": {
+        "title": "Déclaration annuelle",
+        "description": "La déclaration des revenus est une étape obligatoire qui a lieu chaque année au printemps.",
+        "keyPoints": {
+          "title": "Points Clés",
+          "period": "Période : Avril → Mai (date limite selon département).",
+          "how": "Mode : En ligne sur impots.gouv.fr ou application mobile.",
+          "prepare": {
+            "title": "À préparer :",
+            "salaries": "Attestations de salaire",
+            "unemployment": "Attestation Pôle Emploi",
+            "bank": "Relevés bancaires (intérêts, etc.)",
+            "taxCerts": "Attestations fiscales (mutuelle, dons)"
+          },
+          "action": "Action : Vérifier les montants pré-remplis."
+        }
+      },
+      "withholding": {
+        "title": "Prélèvement à la source",
+        "description": "L'impôt est prélevé directement sur vos revenus chaque mois.",
+        "management": {
+          "title": "Gestion",
+          "checkRate": "Vérifier son taux sur impots.gouv.fr.",
+          "adjust": {
+            "title": "Adapter si changement de situation :",
+            "marriage": "Mariage / PACS / Divorce",
+            "birth": "Naissance / décès",
+            "incomeChange": "Baisse ou hausse de revenus"
+          }
+        }
+      },
+      "localTaxes": {
+        "title": "Taxes locales",
+        "description": "Taxes liées à votre habitation.",
+        "propertyTax": {
+          "title": "Taxe foncière (propriétaires)",
+          "deadline": "Échéance : Septembre → Octobre"
+        },
+        "housingTax": {
+          "title": "Taxe d’habitation",
+          "appliesTo": "Concerne uniquement les résidences secondaires.",
+          "deadline": "Échéance : Novembre"
+        }
+      },
+      "wip": "Cette page est en cours de construction pour plus de fonctionnalités."
+    },
+    "housing": {
+      "title": "Maison ou Appartement",
+      "description": "Gérez les informations relatives à votre logement.",
+      "loading": "Chargement...",
+      "contracts": {
+        "title": "Contrats (Énergie & Eau)",
+        "electricity": "Électricité",
+        "gas": "Gaz",
+        "water": "Eau",
+        "provider": "Fournisseur",
+        "contractNumber": "Numéro de contrat",
+        "annualAmount": "Montant annuel (€)"
+      },
+      "insurance": {
+        "title": "Assurance Habitation",
+        "insurer": "Assureur",
+        "contractNumber": "Numéro de contrat",
+        "mainGuarantees": "Garanties principales",
+        "exampleGuarantees": "Ex: Dégât des eaux, Incendie, Vol...",
+        "expiryDate": "Date d'échéance",
+        "annualAmount": "Montant annuel (€)"
+      },
+      "internet": {
+        "title": "Internet & Téléphone",
+        "provider": "Fournisseur",
+        "contractNumber": "Numéro de contrat / ligne",
+        "annualAmount": "Montant annuel (€)"
+      },
+      "info": {
+        "title": "Infos",
+        "openContract": {
+          "title": "Ouvrir un contrat (nouveau logement)",
+          "item1": "Choisir un fournisseur (EDF, Engie, TotalEnergies, etc. – comparer avant).",
+          "item2": "Contacter le fournisseur au moins 2 semaines avant l’emménagement.",
+          "item3": "Donner les infos nécessaires : adresse complète, relevé du compteur (le jour de l’entrée), date d’emménagement, RIB.",
+          "item4": "⚡ Électricité / 🔥 Gaz : parfois intervention d’Enedis (élec) ou GRDF (gaz).",
+          "item5": "💧 Eau : gestion communale → appeler le service des eaux local (ou la mairie)."
+        },
+        "cancelContract": {
+          "title": "Résilier un contrat (ancien logement)",
+          "item1": "Contacter le fournisseur actuel (téléphone, espace client, appli).",
+          "item2": "Fournir : numéro client, relevé du compteur de sortie, nouvelle adresse.",
+          "item3": "Confirmation : tu reçois une facture de résiliation (solde à payer ou remboursement).",
+          "item4": "⚠️ Ne pas oublier : si tu ne résilies pas → tu continues à payer pour l’occupant suivant."
+        },
+        "whenToDoIt": {
+          "title": "📅 Quand le faire ?",
+          "cancellation": "Résiliation → le jour même du départ (ou la veille).",
+          "subscription": "Souscription → 2 à 3 semaines avant l’entrée."
+        },
+        "claim": {
+            "title": "Sinistre → Que faire ?",
+            "item1": "Déclaration dans les 5 jours ouvrés (2 jours pour vol).",
+            "item2": "Par téléphone, appli ou espace client.",
+            "item3": "Joindre preuves : photos, devis, constat amiable.",
+            "item4": "Expertise : l’assureur peut envoyer un expert pour estimer les dommages.",
+            "item5": "Indemnisation : remboursement ou prise en charge selon ton contrat."
+        },
+        "subscribe": {
+            "title": "Souscrire un contrat",
+            "item1": "Choisir fournisseur (Orange, Free, Bouygues, SFR, etc. ou low-cost type Sosh, Red, B&You).",
+            "item2": "Comparer : vitesse Internet, prix, engagement, options (TV, data mobile).",
+            "item3": {
+                "title": "Préparer infos nécessaires :",
+                "p1": "Adresse complète + test d’éligibilité fibre/ADSL.",
+                "p2": "Relevé d’identité bancaire (RIB).",
+                "p3": "Pour mobile : code RIO (Relevé d’Identité Opérateur → obtenu en appelant le 3179)."
+            },
+            "item4": "Installation : RDV technicien (fibre) ou livraison SIM/box."
+        },
+        "cancel": {
+            "title": "❌ Résilier un contrat",
+            "item1": "Période d’engagement : généralement 12 ou 24 mois.",
+            "item2": "Résiliation anticipée = frais (souvent toutes les mensualités restantes si 12 mois, ou 25 % si engagement 24 mois passé la 1ère année).",
+            "item3": "Sans engagement : résiliable à tout moment, frais de fermeture de ligne possibles (~10–50 €).",
+            "item4": {
+                "title": "Procédure :",
+                "p1": "Appeler ou envoyer demande via espace client.",
+                "p2": "Restituer box/équipements (box, décodeur, télécommande, câbles).",
+                "p3": "Attendre facture de clôture."
+            }
+        },
+        "changeProvider": {
+            "title": "🔄 Changer d’opérateur",
+            "item1": "Internet fixe : le nouvel opérateur peut s’occuper de la résiliation de l’ancien contrat.",
+            "item2": "Mobile : garder le même numéro → donner le code RIO au nouvel opérateur, qui gère tout."
+        }
+      }
+    },
+    "papers": {
+      "title": "Papiers Importants",
+      "description": "Gérez vos documents personnels importants.",
+      "loading": "Chargement...",
+      "idCard": "Carte d’identité",
+      "passport": "Passeport",
+      "driversLicense": "Permis de conduire",
+      "healthCard": "Carte Vitale",
+      "healthInsurance": "Mutuelle santé",
+      "number": "Numéro",
+      "issueDate": "Date d'émission",
+      "expirationDate": "Date d'expiration",
+      "points": "Nombre de points",
+      "obtentionDate": "Date d'obtention",
+      "categories": "Catégories",
+      "exampleCategories": "Ex: B, A1",
+      "socialSecurityNumber": "Numéro de sécurité sociale",
+      "insuranceName": "Nom de la mutuelle",
+      "memberNumber": "Numéro d'adhérent",
+      "validityDate": "Date de validité",
+      "info": {
+        "title": "Infos",
+        "idCard": {
+          "item1": "Durée de validité : 15 ans (10 ans si délivrée avant 2014).",
+          "item2": "Où la refaire ? → En mairie avec station biométrique (prendre RDV en ligne).",
+          "item3": "Pièces à fournir : photo d’identité récente, justificatif de domicile, ancienne carte."
+        },
+        "passport": {
+          "item1": "Durée de validité : 10 ans (5 ans pour mineurs).",
+          "item2": "Où le refaire ? → En mairie avec station biométrique (RDV obligatoire).",
+          "item3": "Pièces à fournir : timbre fiscal (: timbres.impots.gouv.fr) payant, photo d’identité, justificatif de domicile, ancien passeport."
+        },
+        "driversLicense": {
+          "item1": "Validité : illimitée pour les anciens modèles \"rose\", mais renouvellement obligatoire pour les nouveaux (15 ans).",
+          "item2": "Vérifier ses points : sur le site Télépoints.",
+          "item3": "Refaire son permis (perdu/volé/détérioré) : demande sur l’ANTS (Agence Nationale des Titres Sécurisés)."
+        },
+        "healthCard": {
+          "item1": "Validité : pas de date d’expiration, mais doit être mise à jour.",
+          "item2": "Mise à jour : en pharmacie ou dans une borne CPAM, au moins 1 fois/an.",
+          "item3": "En cas de perte/vol : déclaration en ligne sur Ameli.fr, un duplicata est envoyé."
+        },
+        "healthInsurance": {
+          "item1": "Contrat : souvent valable 1 an, reconduit automatiquement.",
+          "item2": "Vérification : à la date anniversaire → comparer garanties/prix avec d’autres mutuelles.",
+          "item3": "Résiliation : possible à tout moment après un an (loi résiliation infra-annuelle).",
+          "item4": "En cas de changement d’emploi : penser à activer ou refuser la mutuelle d’entreprise."
+        }
+      }
+    },
+    "vehicle": {
+      "title": "Vehicule",
+      "description": "Gérez les informations concernant votre véhicule.",
+      "loading": "Chargement...",
+      "registrationPlate": "Plaque d'immatriculation",
+      "platePlaceholder": "AA-123-BB",
+      "technicalInspection": {
+        "title": "Contrôle Technique",
+        "lastInspection": "Date du dernier contrôle",
+        "result": "Résultat",
+        "resultPlaceholder": "Favorable, Défavorable...",
+        "info": "Tous les 2 ans (ou 4 ans après première immatriculation)."
+      },
+      "insurance": {
+        "title": "Assurance",
+        "company": "Compagnie",
+        "contractNumber": "Numéro de contrat",
+        "coverage": "Prise en charge",
+        "coveragePlaceholder": "Ex: Tiers, Tous risques...",
+        "expiryDate": "Date d'échéance"
+      },
+      "registrationCard": {
+        "title": "Carte Grise",
+        "formNumber": "Numéro de formule",
+        "certificateDate": "Date du certificat",
+        "address": "Adresse",
+        "info": "Bien penser à changer l'adresse en cas de déménagement."
+      },
+      "maintenance": {
+        "title": "Entretien & Révisions",
+        "description": "Notez ici les dates des derniers entretiens, vidanges, réparations...",
+        "notesPlaceholder": "Ex: Vidange faite le 01/01/2024 à 150 000 km...",
+        "infoTitle": "Infos sur l'entretien",
+        "items": {
+          "oilChange": {
+            "task": "Vidange moteur",
+            "frequency": "Tous les 10 000 à 20 000 km ou 1×/an",
+            "notes": "Vérifier type d’huile (synthétique / minérale)"
+          },
+          "oilFilter": {
+            "task": "Filtre à huile",
+            "frequency": "À chaque vidange",
+            "notes": "Noter date et km dans carnet"
+          },
+          "airFilter": {
+            "task": "Filtre à air moteur",
+            "frequency": "Tous les 15 000 à 30 000 km",
+            "notes": "Vérifier poussière / humidité"
+          },
+          "cabinFilter": {
+            "task": "Filtre habitacle",
+            "frequency": "Tous les 15 000 à 20 000 km ou 1×/an",
+            "notes": "Important pour climatisation et santé"
+          },
+          "brakeFluid": {
+            "task": "Liquide de frein",
+            "frequency": "Tous les 2 ans",
+            "notes": "Indispensable pour sécurité"
+          },
+          "coolant": {
+            "task": "Liquide de refroidissement",
+            "frequency": "Tous les 2 ans",
+            "notes": "Vérifier niveau régulièrement"
+          },
+          "washerFluid": {
+            "task": "Liquide lave-glace",
+            "frequency": "Tous les 3 mois",
+            "notes": "Ajouter si nécessaire"
+          },
+          "wipers": {
+            "task": "Essuie-glaces",
+            "frequency": "1×/an ou dès usure",
+            "notes": "Contrôle visuel avant l’hiver"
+          },
+          "tires": {
+            "task": "Pneus",
+            "frequency": "Pression 1×/mois, rotation tous les 10 000 km",
+            "notes": "Vérifier usure et profondeur"
+          },
+          "brakes": {
+            "task": "Freins (plaquettes / disques)",
+            "frequency": "Plaquettes tous les 20 000 à 40 000 km, disques 60 000 km",
+            "notes": "Tester au freinage"
+          }
+        }
+      },
+      "claims": {
+        "title": "Sinistres",
+        "insuranceDeclaration": {
+          "title": "Déclaration à l’assurance",
+          "item1": "Délai légal : 5 jours ouvrés (2 jours si vol ou incendie).",
+          "item2": "Mode de déclaration : Espace en ligne, application mobile, téléphone + confirmation écrite.",
+          "item3": "À joindre : constat amiable, photos, devis éventuel.",
+          "item4": "Penser à noter le numéro de dossier."
+        },
+        "expertise": {
+          "title": "Expertise",
+          "item1": "L’assurance peut envoyer un expert pour évaluer les dommages.",
+          "item2": "Prévoir de laisser l’auto à l’atelier agréé si nécessaire.",
+          "item3": "Conserver une liste des réparations et devis."
+        },
+        "compensation": {
+          "title": "Indemnisation / Remboursement",
+          "item1": "Selon contrat : réparation en garage agréé ou remboursement.",
+          "item2": "Suivi du dossier : noter date de déclaration, RDV expert, réparations, montant remboursé / franchise."
+        }
+      }
+    },
+    "budget": {
+      "title": "Budget",
+      "description": "Pour le mois de {{month}}",
+      "revenues": "Revenus",
+      "fixedExpenses": "Frais fixe",
+      "variableExpenses": "Frais variable",
+      "credits": "Crédit",
+      "leisure": "Loisir",
+      "extra": "Extra",
+      "savings": "Épargne",
+      "newItem": "Nouveau...",
+      "total": "Total",
+      "totalRevenues": "Total Revenus",
+      "totalExpenses": "Total Dépenses",
+      "cumulativeSavings": "Épargne Cumulée",
+      "remainingBalance": "Solde Restant (ce mois)"
+    },
+     "mealPlanner": {
+      "title": "Menu de la semaine",
+      "description": "Semaine du {{start}} au {{end}}",
+      "loading": "Chargement du planificateur...",
+      "days": {
+        "monday": "Lundi",
+        "tuesday": "Mardi",
+        "wednesday": "Mercredi",
+        "thursday": "Jeudi",
+        "friday": "Vendredi",
+        "saturday": "Samedi",
+        "sunday": "Dimanche"
+      },
+      "meals": {
+        "breakfast": "Petit-déjeuner",
+        "lunch": "Déjeuner",
+        "dinner": "Dîner"
+      },
+      "shoppingList": {
+        "title": "Ingrédients à acheter",
+        "placeholder": "Notez ici votre liste de courses..."
+      }
+    },
+     "seasonal": {
+      "title": "Fruits et Légumes de saisons",
+      "description": "Découvrez les produits de saison pour une alimentation plus locale et savoureuse.",
+      "loading": "Chargement...",
+      "seasons": {
+        "spring": "Printemps",
+        "summer": "Été",
+        "autumn": "Automne",
+        "winter": "Hiver"
+      },
+      "recipeIdeas": "Idées de recettes pour l'{{season}}",
+      "categories": {
+        "appetizer": "Apéro",
+        "starter": "Entrées",
+        "main": "Plats",
+        "dessert": "Desserts"
+      },
+      "fruits": "Fruits",
+      "vegetables": "Légumes"
+    },
+    "gratitude": {
+      "title": "Gratitude",
+      "subtitle1": "La vie est belle,",
+      "subtitle2": "il suffit de savoir regarder :)",
+      "prideTitle": "Mes fiertés et accomplissements de la journée",
+      "phraseTitle": "Phrase gratifiante pour ta journée",
+      "reasonsTitle": "Trois évènements ou tu peux être reconnaissant(e)",
+      "drawingTitle": "Illustre ta journée en un dessin ❋",
+      "drawingPlaceholder": "Zone de dessin"
+    },
+    "inspiration": {
+      "title": "Inspiration",
+      "description": "Votre petit boost de motivation et de créativité quotidien.",
+      "quoteTitle": "Citation inspirante du jour",
+      "conversationTitle": "Une conversation inspirante",
+      "conversationPlaceholder": "Notez un échange qui vous a marqué...",
+      "creativeTitle": "Un moment créatif",
+      "creativePlaceholder": "Une idée, un dessin, une pensée créative...",
+      "undertakingTitle": "Une chose à entreprendre",
+      "undertakingPlaceholder": "Quelle petite ou grande action pouvez-vous initier aujourd'hui ?"
+    },
+     "brainDump": {
+      "title": "Décharge Emotionnelle",
+      "description": "Semaine du {{start}} au {{end}}",
+      "section1": "1. État général de la semaine",
+      "mood": "Humeur",
+      "moods": {
+        "veryGood": "Très bien",
+        "good": "Bien",
+        "neutral": "Neutre",
+        "sad": "Triste",
+        "angry": "En colère"
+      },
+      "keywords": "Mots-clefs",
+      "addKeyword": "Ajoutez un mot-clef...",
+      "section2": "2. Évènement marquant",
+      "positivePlaceholder": "Le positif...",
+      "negativePlaceholder": "Le négatif...",
+      "section3": "3. Réaction & Gestion",
+      "reactionPlaceholder": "Comment j'ai réagi ?",
+      "helpedPlaceholder": "Ce qui m'a aidé...",
+      "hinderedPlaceholder": "Ce qui m'a gêné...",
+      "section4": "4. Émotions ressenties",
+      "emotions": {
+        "happy": "Joyeux(se)",
+        "grateful": "Reconnaissant(e)",
+        "serene": "Serein(e)",
+        "proud": "Fier(e)",
+        "optimistic": "Optimiste",
+        "loved": "Aimé(e)",
+        "anxious": "Anxieux(se)",
+        "stressed": "Stressé(e)",
+        "tired": "Fatigué(e)",
+        "frustrated": "Frustré(e)",
+        "lonely": "Seul(e)",
+        "confused": "Confus(e)"
+      },
+      "section5": "5. Leçon / Prise de conscience",
+      "lessonPlaceholder": "Ce que j'ai appris...",
+      "improvementPlaceholder": "Ce que je veux améliorer...",
+      "section6": "6. Dit ce que tu as sur le coeur",
+      "heartPlaceholder": "Sur cette semaine...",
+      "section7": "7. Reset pour la prochaine semaine",
+      "letGoPlaceholder": "Ce que je laisse derrière moi...",
+      "carryOverPlaceholder": "Ce que j'emporte et que je perfectionne...",
+      "section8": "8. Interaction avec les autres",
+      "addInteraction": "Ajouter interaction"
+    },
+    "birthdays": {
+      "title": "Anniversaire",
+      "description": "Ne manquez plus jamais une date importante.",
+      "centerText": "Anniversaires",
+      "recap": "Récapitulatif",
+      "addIn": "Ajouter un anniversaire en {{month}}",
+      "dayPlaceholder": "Jour",
+      "namePlaceholder": "Nom",
+      "noBirthdays": "Aucun anniversaire renseigné. Cliquez sur un mois pour en ajouter !"
+    },
+     "gifts": {
+        "title": "Idées Cadeaux",
+        "description": "Notez vos idées pour ne jamais être pris au dépourvu.",
+        "categories": {
+            "women": "Femmes",
+            "men": "Hommes",
+            "couple": "Couple",
+            "children": "Enfants",
+            "birth": "Naissance",
+            "custom": "Cadeau Personnalisé",
+            "other_occasions": "Autres occasions"
+        },
+        "subcategories": {
+            "birthday": "Anniversaire",
+            "christmas": "Noël",
+            "birth": "Naissance"
+        }
+    },
+    "media": {
+        "title": "Films et Séries",
+        "description": "Gardez une trace de ce que vous voulez regarder.",
+        "edit": "Modifier le {{type}}",
+        "add": "Ajouter un(e) {{type}}",
+        "fieldTitle": "Titre",
+        "fieldGenre": "Genre",
+        "fieldStatus": "Statut",
+        "statusValues": {
+            "toWatch": "À voir",
+            "watching": "En cours",
+            "watched": "Vu"
+        },
+        "fieldSummary": "Résumé / Avis",
+        "fieldRating": "Note",
+        "noMedia": "Aucun(e) {{type}} ajouté(e) pour le moment.",
+        "tabs": {
+            "movies": "Films",
+            "series": "Séries"
+        }
+    },
+    "books": {
+        "title": "Livres",
+        "description": "Votre bibliothèque et vos fiches de lecture personnelles.",
+        "editTitle": "Modifier le livre",
+        "addTitle": "Ajouter un nouveau livre",
+        "fieldTitle": "Titre",
+        "fieldAuthor": "Auteur",
+        "fieldGenre": "Genre",
+        "genrePlaceholder": "Ex: Science-Fiction, Romance...",
+        "fieldStatus": "Statut",
+        "statusValues": {
+            "toRead": "À lire",
+            "reading": "En cours",
+            "finished": "Terminé"
+        },
+        "fieldFormat": "Format",
+        "formatPlaceholder": "Choisir un format",
+        "formatValues": {
+            "paper": "Papier",
+            "audio": "Audio",
+            "ebook": "Ebook"
+        },
+        "fieldStartDate": "Date de début",
+        "fieldEndDate": "Date de fin",
+        "fieldSummary": "Résumé",
+        "fieldLikes": "Points appréciés",
+        "fieldDislikes": "Points moins intéressants",
+        "fieldRating": "Note",
+        "fieldConclusion": "Conclusion",
+        "noBooks": "Vous n'avez pas encore ajouté de livre."
+    },
+    "objectifs": {
+      "title": "Objectifs",
+      "description": "Définissez et suivez vos objectifs annuels, trimestriels et semestriels."
+    },
+    "projects": {
+      "title": "Rendez-vous & Tâches",
+      "description": "Organisez vos rendez-vous, vos tâches et vos projets.",
+      "completedOn": "Atteint le {{date}}",
+      "newObjectivePlaceholder": "Nouvel objectif...",
+      "dateRangePlaceholder": "Choisir une date ou une plage",
+      "noObjectives": "Aucun objectif pour le moment."
+    },
+    "yearPage": {
+      "title": "Vue Annuelle",
+      "legend": {
+        "expiration": "Expiration"
+      },
+      "tooltip": {
+        "expiration": "Expiration: {{name}}"
+      },
+      "objectivesTitle": "Mes Objectifs & Projets",
+      "objectivesDescription": "Définissez vos objectifs principaux, trimestriels et semestriels pour l'année.",
+      "tabs": {
+        "main": "Annuels",
+        "quarterly": "Trimestriels",
+        "semiannual": "Semestriels"
+      },
+      "newQuarterlyPlaceholder": "Nouvel objectif trimestriel...",
+      "newSemiannualPlaceholder": "Nouvel objectif semestriel..."
+    },
+    "monthPage": {
+      "title": "Vue Mensuelle",
+      "objectivesTitle": "Objectifs du mois",
+      "prioritiesTitle": "Priorités",
+      "prioritiesPlaceholder": "Sur quoi devez-vous vous concentrer en priorité ?",
+      "notePlaceholder": "Écrivez ici..."
+    },
+    "weeksPage": {
+      "title": "Notes Hebdomadaires",
+      "description": "Semaine du {{start}} au {{end}}",
+      "tasksTitle": "Tâches à faire",
+      "newTaskPlaceholder": "Nouvelle tâche...",
+      "prioritiesTitle": "Priorités",
+      "newPriorityPlaceholder": "Nouvelle priorité...",
+      "appointmentsTitle": "Rendez-vous",
+      "newAppointmentPlaceholder": "Nouveau rendez-vous..."
+    },
+    "trackers": {
+      "sport": {
+        "title": "Tracker Sport",
+        "description": "Planifiez votre semaine et suivez vos progrès.",
+        "activitiesTitle": "Mes Activités Sportives",
+        "addActivity": "Ajouter une activité",
+        "activitiesDescription": "Définissez vos sports, vos objectifs et planifiez-les dans la semaine.",
+        "noActivity": "Aucune activité définie.",
+        "goalPerWeek": "{{count}}x / sem",
+        "planningTitle": "Mon Planning",
+        "addSession": "Ajouter une séance...",
+        "goalsTitle": "Objectifs de la semaine",
+        "goalsDescription": "Suivez vos progrès par rapport aux objectifs que vous vous êtes fixés.",
+        "noGoals": "Aucun objectif hebdomadaire défini pour vos activités.",
+        "editActivity": "Modifier l'activité",
+        "newActivity": "Nouvelle activité sportive",
+        "name": "Nom",
+        "goal": "Objectif / semaine",
+        "goalPlaceholder": "Ex: 3 (optionnel)",
+        "day1": "Jour 1",
+        "day2": "Jour 2",
+        "chooseDay": "Choisir un jour (optionnel)",
+        "noDay": "Aucun",
+        "time": "Heure",
+        "color": "Couleur"
+      }
+    }
+  },
+  "categories": {
+    "trackers": {
+      "title": "Suivis & Habitudes",
+      "description": "Enregistrez et suivez vos habitudes quotidiennes."
+    },
+    "charts": {
+      "title": "Graphiques",
+      "description": "Visualisez vos progrès et vos habitudes avec des graphiques."
+    },
+    "wellBeing": {
+      "title": "Bien-être & Introspection",
+      "description": "Prenez du temps pour vous avec le journal de gratitude, les inspirations quotidiennes et la décharge émotionnelle."
+    },
+    "hobbies": {
+      "title": "Loisirs",
+      "description": "Organisez vos activités de loisirs : anniversaires, idées cadeaux, listes de films/séries et de livres."
+    },
+    "food": {
+      "title": "Alimentation",
+      "description": "Planifiez vos repas de la semaine et découvrez les fruits et légumes de saison."
+    },
+    "admin": {
+      "title": "Administratif",
+      "description": "Centralisez et gérez toutes vos informations administratives importantes : budget, papiers, logement, etc."
+    }
+  }
+}

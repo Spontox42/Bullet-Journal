@@ -1,0 +1,207 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply font-body;
+  }
+}
+
+@layer base {
+  :root {
+    --background: 345 40% 95%;
+    --foreground: 345 10% 10%;
+    --card: 345 40% 97%;
+    --card-foreground: 345 10% 10%;
+    --popover: 345 40% 97%;
+    --popover-foreground: 345 10% 10%;
+    --primary: 342 90% 50%;
+    --primary-foreground: 345 60% 98%;
+    --secondary: 342 70% 92%;
+    --secondary-foreground: 345 10% 10%;
+    --muted: 342 70% 90%;
+    --muted-foreground: 345 10% 45%;
+    --accent: 342 80% 86%;
+    --accent-foreground: 345 10% 10%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 342 70% 85%;
+    --input: 342 70% 85%;
+    --ring: 342 90% 50%;
+    --chart-1: 342 83% 69%;
+    --chart-2: 22 83% 69%;
+    --chart-3: 42 83% 69%;
+    --chart-4: 162 83% 69%;
+    --chart-5: 282 83% 69%;
+    --radius: 0.5rem;
+
+    --sidebar-background: 345 40% 85%;
+    --sidebar-foreground: 345 10% 10%;
+    --sidebar-primary: 342 83% 55%;
+    --sidebar-primary-foreground: 345 60% 98%;
+    --sidebar-accent: 342 70% 85%;
+    --sidebar-accent-foreground: 345 10% 10%;
+    --sidebar-border: 342 50% 88%;
+    --sidebar-ring: 342 83% 69%;
+  }
+
+  .theme-rose {
+    --background: 345 40% 95%;
+    --foreground: 345 10% 10%;
+    --card: 345 40% 97%;
+    --card-foreground: 345 10% 10%;
+    --primary: 342 90% 50%;
+    --primary-foreground: 345 60% 98%;
+    --secondary: 342 70% 92%;
+    --secondary-foreground: 345 10% 10%;
+    --muted: 342 70% 90%;
+    --muted-foreground: 345 10% 45%;
+    --accent: 342 80% 86%;
+    --accent-foreground: 345 10% 10%;
+    --border: 342 70% 85%;
+    --input: 342 70% 85%;
+    --ring: 342 90% 50%;
+    --chart-1: 342 83% 69%;
+    --sidebar-background: 345 40% 85%;
+    --sidebar-foreground: 345 10% 10%;
+    --sidebar-primary: 342 83% 55%;
+    --sidebar-primary-foreground: 345 60% 98%;
+    --sidebar-accent: 342 70% 85%;
+    --sidebar-accent-foreground: 345 10% 10%;
+    --sidebar-border: 342 50% 88%;
+    --sidebar-ring: 342 83% 69%;
+  }
+
+  .theme-green {
+    --background: 145 20% 94%;
+    --foreground: 145 15% 15%;
+    --card: 145 20% 96%;
+    --card-foreground: 145 15% 15%;
+    --popover: 145 30% 97%;
+    --popover-foreground: 145 15% 15%;
+    --primary: 142 80% 35%;
+    --primary-foreground: 145 20% 98%;
+    --secondary: 142 50% 92%;
+    --secondary-foreground: 145 15% 15%;
+    --muted: 142 50% 90%;
+    --muted-foreground: 145 15% 45%;
+    --accent: 142 50% 86%;
+    --accent-foreground: 145 15% 15%;
+    --border: 142 50% 87%;
+    --input: 142 50% 87%;
+    --ring: 142 80% 35%;
+    --chart-1: 142 76% 42%;
+    --sidebar-background: 145 20% 80%;
+    --sidebar-foreground: 145 15% 15%;
+    --sidebar-primary: 142 76% 35%;
+    --sidebar-primary-foreground: 145 20% 98%;
+    --sidebar-accent: 142 30% 86%;
+    --sidebar-accent-foreground: 145 15% 15%;
+    --sidebar-border: 142 25% 85%;
+    --sidebar-ring: 142 76% 42%;
+  }
+
+  .theme-blue {
+    --background: 220 30% 95%;
+    --foreground: 220 15% 20%;
+    --card: 220 30% 97%;
+    --card-foreground: 220 15% 20%;
+    --popover: 220 50% 98%;
+    --popover-foreground: 220 15% 20%;
+    --primary: 217 95% 50%;
+    --primary-foreground: 220 40% 99%;
+    --secondary: 217 70% 92%;
+    --secondary-foreground: 220 15% 20%;
+    --muted: 217 70% 90%;
+    --muted-foreground: 220 15% 45%;
+    --accent: 217 70% 86%;
+    --accent-foreground: 220 15% 20%;
+    --border: 217 70% 87%;
+    --input: 217 70% 87%;
+    --ring: 217 95% 50%;
+    --chart-1: 217 91% 60%;
+    --sidebar-background: 220 30% 85%;
+    --sidebar-foreground: 220 15% 20%;
+    --sidebar-primary: 217 91% 50%;
+    --sidebar-primary-foreground: 220 40% 99%;
+    --sidebar-accent: 217 50% 86%;
+    --sidebar-accent-foreground: 220 15% 20%;
+    --sidebar-border: 217 40% 85%;
+    --sidebar-ring: 217 91% 60%;
+  }
+
+  .theme-purple {
+    --background: 270 30% 95%;
+    --foreground: 270 15% 20%;
+    --card: 270 30% 97%;
+    --card-foreground: 270 15% 20%;
+    --popover: 270 50% 98%;
+    --popover-foreground: 270 15% 20%;
+    --primary: 262 90% 55%;
+    --primary-foreground: 270 40% 99%;
+    --secondary: 262 70% 92%;
+    --secondary-foreground: 270 15% 20%;
+    --muted: 262 70% 90%;
+    --muted-foreground: 270 15% 45%;
+    --accent: 262 70% 86%;
+    --accent-foreground: 270 15% 20%;
+    --border: 262 70% 87%;
+    --input: 262 70% 87%;
+    --ring: 262 90% 55%;
+    --chart-1: 262 85% 61%;
+    --sidebar-background: 270 30% 85%;
+    --sidebar-foreground: 270 15% 20%;
+    --sidebar-primary: 262 85% 52%;
+    --sidebar-primary-foreground: 270 40% 99%;
+    --sidebar-accent: 262 50% 86%;
+    --sidebar-accent-foreground: 270 15% 20%;
+    --sidebar-border: 262 40% 85%;
+    --sidebar-ring: 262 85% 61%;
+  }
+
+  .dark {
+    --background: 345 10% 10%;
+    --foreground: 345 10% 90%;
+    --card: 345 10% 10%;
+    --card-foreground: 345 10% 90%;
+    --popover: 345 10% 10%;
+    --popover-foreground: 345 10% 90%;
+    --primary: 342 73% 64%;
+    --primary-foreground: 345 10% 98%;
+    --secondary: 342 10% 20%;
+    --secondary-foreground: 345 10% 90%;
+    --muted: 342 10% 25%;
+    --muted-foreground: 345 10% 60%;
+    --accent: 342 10% 30%;
+    --accent-foreground: 345 10% 90%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 342 10% 28%;
+    --input: 342 10% 28%;
+    --ring: 342 73% 64%;
+    --chart-1: 342 73% 64%;
+    --chart-2: 22 73% 64%;
+    --chart-3: 42 73% 64%;
+    --chart-4: 162 73% 64%;
+    --chart-5: 282 73% 64%;
+
+    --sidebar-background: 345 10% 8%;
+    --sidebar-foreground: 345 10% 90%;
+    --sidebar-primary: 342 73% 55%;
+    --sidebar-primary-foreground: 345 10% 98%;
+    --sidebar-accent: 342 10% 25%;
+    --sidebar-accent-foreground: 345 10% 90%;
+    --sidebar-border: 342 10% 28%;
+    --sidebar-ring: 342 73% 64%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}

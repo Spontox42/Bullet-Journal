@@ -1,0 +1,6 @@
+{
+    "github.allowUnsafeSSL": true,
+    "github.customPullRequestDescription": "gitEditor",
+    "github.customPullRequestTitle": true,
+    "terminal.integrated.sendKeybindingsToShell": true
+}
